@@ -13,6 +13,8 @@ The purpose of setting a limit is to establish a maximum threshold for the numbe
 
 ## Methods
 
+You can also find the API exposed publicly using [Open API](http://web-crawl-env.eba-upp2ihyt.eu-west-2.elasticbeanstalk.com/v3/api-docs).
+
 ### Crawl
 
 #### Crawl a URL:
