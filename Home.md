@@ -7,9 +7,9 @@
 
 ## Assumptions
 
-Since there is no communication with the business I've made some assumptions which might be worth documenting.
-I've added a limit to the web-crawl application to support more flexibility to the end-users and limit the number of URLs crawled. There might be a case where crawling a URL might take a lot of time and resources so it might also be a good way to protect our service.
-The default limit is `100` if not specified.
+In order to enhance the flexibility of our web-crawl application and ensure efficient use of resources, we have implemented a limit feature for the number of URLs that can be crawled. This allows us to better cater to the needs of our end-users while also protecting the overall service.
+
+The purpose of setting a limit is to establish a maximum threshold for the number of URLs that can be processed by the web-crawl application. By default, the limit is set to 100 if the user does not specify a different value. This default value acts as a safeguard, preventing excessive consumption of time and resources that may occur when crawling a large number of URLs.
 
 ## Methods
 
